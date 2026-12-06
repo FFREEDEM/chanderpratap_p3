@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorry, Madam Ji 🧸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="bear" id="bear" aria-hidden="true">🧸</div>
+      <div class="bubble">
+        <h1>Sorry, <span id="herName">Madam Ji</span>!</h1>
+        <p class="hand">galti ho gayi mujhse… 🥺</p>
+      </div>
+      <a class="scroll" href="#letter">neeche aao, kuch kehna hai ↓</a>
+    </section>
+
+    <!-- Letter -->
+    <section class="letter" id="letter">
+      <div class="paper">
+        <h2>Ek chhoti si chitthi</h2>
+        <p>Pyaari <b class="nm">Madam Ji</b>,</p>
+        <p>Mujhe pata hai meri galti thi. Mujhe aise nahi karna chahiye tha, aur main sach mein sorry hoon.</p>
+        <p>Aapka gussa bhi cute lagta hai, par aapko udaas dekhna mujhse bilkul bardaasht nahi hota.</p>
+        <p>Ek mauka de do, main sab theek kar dunga. 🌷</p>
+        <p class="sign hand">— <span id="fromName">Aapka apna</span></p>
+      </div>
+    </section>
+
+    <!-- Promises -->
+    <section class="promises">
+      <h2>Meri 3 promises 🤞</h2>
+      <p class="sub">Card pe tap karo</p>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <!-- Ask -->
+    <section class="ask" id="ask">
+      <h2>Toh… maaf kar doge na? 🥹</h2>
+      <div class="btns" id="btns">
+        <button class="yes" id="yes">Haan, maaf kiya 💖</button>
+        <button class="no" id="no">Nahi</button>
+      </div>
+      <p class="hint" id="hint"></p>
+    </section>
+  </main>
+
+  <!-- Result -->
+  <div class="result" id="result" hidden>
+    <div class="result-card" role="dialog" aria-modal="true" aria-labelledby="rt">
+      <div class="big">🥰</div>
+      <h2 id="rt">Yaaay! Thank you!</h2>
+      <p>Aap duniya ki sabse pyaari <span class="nm">Madam Ji</span> ho.</p>
+      <div class="coupon">
+        <b>Treat Coupon 🍫</b>
+        <span>earings + 1 chocolate + 1 hug<br>Valid: jab bhi aap chaho</span>
+      </div>
+      <button class="again" id="again">Phir se dekho</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
